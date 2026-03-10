@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mustapha Ben Haj Miniaoui — AI/ML Engineer</title>
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero__photo-wrapper">
+      <img
+        class="hero__photo"
+        src="assets/images/profile.jpg"
+        alt="Mustapha Ben Haj Miniaoui"
+      />
+    </div>
+    <h1 class="hero__name">
+      Mustapha <span class="hero__name--accent">Ben Haj Miniaoui</span>
+    </h1>
+    <p class="hero__role">AI / ML Engineer</p>
+    <p class="hero__company">Scientist @ <span class="hero__name--accent">Infor</span> · Tunis, Tunisia</p>
+    <div class="hero__links">
+      <a href="https://github.com/mustaphabenhajm" class="btn btn--ghost" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/mustaphabenhajm" class="btn btn--ghost" target="_blank">LinkedIn</a>
+      <a href="mailto:benhajm.mustapha@gmail.com" class="btn btn--primary">Contact Me</a>
+    </div>
+
+    <!-- Stats inside hero -->
+    <div class="hero__stats">
+      <div class="stats__item">
+        <span class="stats__number">4<span class="stats__unit">+</span></span>
+        <span class="stats__label">Years Experience</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__number">10<span class="stats__unit">+</span></span>
+        <span class="stats__label">Projects Shipped</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__number">1</span>
+        <span class="stats__label">Tech Lead Role</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__number">2</span>
+        <span class="stats__label">Companies</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__number">1<span class="stats__unit">+</span></span>
+        <span class="stats__label">Intern Mentored</span>
+      </div>
+    </div>
+
+    <a class="hero__scroll-hint" href="#experience">
+      <span class="hero__scroll-hint-text">Experience</span>
+      <div class="hero__scroll-arrow"></div>
+    </a>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="section__title">Experience</h2>
+      <div class="timeline">
+
+
+        <!-- Infor -->
+        <div class="timeline__item">
+          <div class="timeline__header">
+            <img class="timeline__logo" src="assets/images/infor-logo.png" alt="Infor" />
+            <div class="timeline__meta">
+              <h3 class="timeline__role">Scientist</h3>
+              <span class="timeline__period">Present</span>
+            </div>
+          </div>
+          <ul class="timeline__bullets">
+            <li>Optimized cross-sell recommendations to be <strong>customer-segment specific</strong>, improving relevance and conversion.</li>
+            <li>Built product similarity engine combining <strong>TF-IDF</strong>, <strong>BM25</strong>, and <strong>dense embeddings</strong> for multi-signal ranking.</li>
+            <li>Mentored an intern on product recommendation using <strong>Contextual Bandits</strong>, guiding design through delivery.</li>
+          </ul>
+        </div>
+
+        <!-- InstaDeep -->
+        <div class="timeline__item">
+          <div class="timeline__header">
+            <img class="timeline__logo" src="assets/images/instadeep-logo.png" alt="InstaDeep" />
+            <div class="timeline__meta">
+              <h3 class="timeline__role">Machine Learning Engineer</h3>
+              <span class="timeline__period">Oct 2021 – Present</span>
+            </div>
+          </div>
+          <ul class="timeline__bullets">
+            <li>Led AI data extraction pipeline (Textract + YOLO + LLMs) — <strong>4 days → 10 min</strong> at 98.9% accuracy.</li>
+            <li>Built contextual bandit pricing system achieving <strong>13% NET profit increase</strong>.</li>
+            <li>Delivered BERT classifier (98.73%) + RAG system (92%) for pharma regulatory compliance.</li>
+            <li>Created internal MCP knowledge tool reducing project setup time by <strong>60%</strong>.</li>
+            <li>Built NL-to-SQL/Cypher recruitment agent serving a <strong>10K+ candidate</strong> database.</li>
+            <li>Taught NLP fundamentals at <strong>ENIT</strong> for 2 consecutive years.</li>
+          </ul>
+        </div>
+
+      </div>
+      <a class="scroll-next" href="#projects">
+        <span class="scroll-next__text">Featured Projects</span>
+        <div class="scroll-next__arrow"></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section class="section section--alt" id="projects">
+    <div class="container">
+      <h2 class="section__title">Featured Projects</h2>
+      <div class="projects__grid">
+
+        <div class="card">
+          <div class="card__tag">LLM · OCR · AWS</div>
+          <h3 class="card__title">AI Data Extraction System</h3>
+          <p class="card__desc">Led a 3-person team to build an AI pipeline using Textract, YOLO, and LLMs to extract structured data from scanned PDFs. Deployed on AWS with Streamlit + FastAPI.</p>
+          <ul class="card__metrics">
+            <li>4 days → <strong>10 minutes</strong> extraction time</li>
+            <li><strong>98.9%</strong> accuracy</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card__tag">RAG · Pricing · RL</div>
+          <h3 class="card__title">Contextual Bandit Pricing System</h3>
+          <p class="card__desc">Production-ready data pipeline with Ray + Athena. Parallelized inference with DASK for a contextual bandit approach to pricing optimization.</p>
+          <ul class="card__metrics">
+            <li><strong>13%</strong> NET profit increase</li>
+            <li>Inference: 15 min → <strong>2 minutes</strong></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card__tag">BERT · RAG · Pharma</div>
+          <h3 class="card__title">AI Regulatory Response Assistant</h3>
+          <p class="card__desc">AI assistant helping pharmaceutical companies respond to health authority inquiries. BERT-based question extractor + RAG-powered answer system deployed on AWS.</p>
+          <ul class="card__metrics">
+            <li>BERT classifier: <strong>98.73%</strong> accuracy</li>
+            <li>RAG: <strong>92%</strong> human-validated accuracy</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card__tag">MCP · Embeddings · Cursor IDE</div>
+          <h3 class="card__title">MCP Internal Knowledge Tool</h3>
+          <p class="card__desc">Internal tool for Cursor IDE users to reuse code and project setups by retrieving similar historical implementations via embeddings and vector search.</p>
+          <ul class="card__metrics">
+            <li><strong>60%</strong> reduction in project setup time</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card__tag">NLP · LlamaIndex · Neo4j</div>
+          <h3 class="card__title">AI DB Manager — Recruitment Agent</h3>
+          <p class="card__desc">Natural language agent using ReAct paradigm, LlamaIndex, and GPT to query Iceberg (SQL) and Neo4j (Cypher) databases. Enables plain-English recruiter queries.</p>
+          <ul class="card__metrics">
+            <li>Supports <strong>10K+</strong> candidate database</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card__tag">LLMs · LangChain · GCP</div>
+          <h3 class="card__title">AI Scientific Paper Assistant</h3>
+          <p class="card__desc">Platform to search and summarize 400+ scientific papers using LLMs, FastAPI, LangChain, and HuggingFace Transformers. Deployed on GCP with GitLab CI/CD.</p>
+          <ul class="card__metrics">
+            <li>GPU memory: 40GB → <strong>29GB</strong> via quantization</li>
+            <li>Corpus: <strong>400+</strong> scientific papers</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card__tag">Recommendation · NLP · Infor</div>
+          <h3 class="card__title">Cross-sell Recommendation Optimization</h3>
+          <p class="card__desc">Redesigned cross-sell recommendations to be customer-segment specific, replacing one-size-fits-all suggestions with targeted product pairings per customer cohort.</p>
+          <ul class="card__metrics">
+            <li>Segment-aware ranking improving <strong>relevance & conversion</strong></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card__tag">TF-IDF · BM25 · Embeddings · Infor</div>
+          <h3 class="card__title">Product Similarity Engine</h3>
+          <p class="card__desc">Built a multi-signal product similarity system combining TF-IDF, BM25, and dense embeddings for robust ranking across heterogeneous product catalogs.</p>
+          <ul class="card__metrics">
+            <li><strong>3 retrieval signals</strong> fused into a single ranking model</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card__tag">RL · Sports Analytics · LSTM</div>
+          <h3 class="card__title">Football Player Ranking Models</h3>
+          <p class="card__desc">Built data pipelines for football action data ingestion. Reproduced VAEP and two-tower LSTM papers, producing interpretable player rankings via RL-based value functions.</p>
+          <ul class="card__metrics">
+            <li>Reproduced <strong>2 research papers</strong> end-to-end</li>
+            <li>Interpretable rankings via <strong>RL value functions</strong></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card__tag">PyTorch · XGBoost · Benchmarking</div>
+          <h3 class="card__title">Deep Learning for Tabular Data</h3>
+          <p class="card__desc">Researched and implemented 5+ deep models from scratch (TabNet, FT-Transformer, NODE). Built a modular benchmarking pipeline across 15+ datasets comparing DL vs. tree-based methods.</p>
+          <ul class="card__metrics">
+            <li><strong>5+</strong> models implemented from scratch</li>
+            <li>Benchmarked on <strong>15+</strong> datasets</li>
+          </ul>
+        </div>
+
+      </div>
+      <a class="scroll-next" href="#skills">
+        <span class="scroll-next__text">Technical Skills</span>
+        <div class="scroll-next__arrow"></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section__title">Technical Skills</h2>
+      <div class="skills__grid">
+
+        <div class="skill-group">
+          <h4 class="skill-group__title">LLM / NLP</h4>
+          <div class="skill-group__tags">
+            <span class="tag">RLHF</span><span class="tag">PPO</span><span class="tag">GRPO</span>
+            <span class="tag">Fine-tuning</span><span class="tag">RAG</span>
+            <span class="tag">Prompt Engineering</span><span class="tag">Model Alignment</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4 class="skill-group__title">ML / DL Frameworks</h4>
+          <div class="skill-group__tags">
+            <span class="tag">PyTorch</span><span class="tag">TensorFlow</span>
+            <span class="tag">HuggingFace</span><span class="tag">Scikit-Learn</span>
+            <span class="tag">XGBoost</span><span class="tag">LightGBM</span>
+            <span class="tag">PEFT</span><span class="tag">TRL</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4 class="skill-group__title">Cloud & Databases</h4>
+          <div class="skill-group__tags">
+            <span class="tag">AWS</span><span class="tag">GCP</span>
+            <span class="tag">Athena</span><span class="tag">Weaviate</span>
+            <span class="tag">Neo4j</span><span class="tag">SQL Server</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4 class="skill-group__title">Data Engineering & DevOps</h4>
+          <div class="skill-group__tags">
+            <span class="tag">Ray</span><span class="tag">Dask</span>
+            <span class="tag">Pandas</span><span class="tag">NumPy</span>
+            <span class="tag">Docker</span><span class="tag">GitLab CI/CD</span>
+            <span class="tag">FastAPI</span><span class="tag">Streamlit</span>
+          </div>
+        </div>
+
+      </div>
+      <a class="scroll-next" href="#education">
+        <span class="scroll-next__text">Education & Certifications</span>
+        <div class="scroll-next__arrow"></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION & CERTS ===================== -->
+  <section class="section section--alt" id="education">
+    <div class="container">
+      <h2 class="section__title">Education & Certifications</h2>
+      <div class="edu__grid">
+        <div class="edu__item">
+          <span class="edu__year">2016 – 2021</span>
+          <h4 class="edu__degree">Computer Engineering Diploma</h4>
+          <p class="edu__school">ESPRIT · Data Science Major</p>
+        </div>
+        <div class="edu__item">
+          <span class="edu__year">Certified</span>
+          <h4 class="edu__degree">DevOps ML Engineer</h4>
+          <p class="edu__school">Certification</p>
+        </div>
+        <div class="edu__item">
+          <span class="edu__year">Certified</span>
+          <h4 class="edu__degree">Reinforcement Learning Nanodegree</h4>
+          <p class="edu__school">Udacity</p>
+        </div>
+        <div class="edu__item">
+          <span class="edu__year">2023 – 2024</span>
+          <h4 class="edu__degree">University Instructor — NLP</h4>
+          <p class="edu__school">National Engineering School of Tunis (ENIT)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <p>© 2026 Mustapha Ben Haj Miniaoui · <a href="mailto:benhajm.mustapha@gmail.com">benhajm.mustapha@gmail.com</a></p>
+  </footer>
+
+</body>
+</html>
