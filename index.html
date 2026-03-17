@@ -9,8 +9,12 @@
 </head>
 <body>
 
+  <!-- Neural Network Background Canvas -->
+  <canvas id="nn-canvas"></canvas>
+
   <!-- ===================== HERO ===================== -->
   <section class="hero">
+    <p class="hero__layer-tag">// input_layer</p>
     <div class="hero__photo-wrapper">
       <img
         class="hero__photo"
@@ -21,15 +25,16 @@
     <h1 class="hero__name">
       Mustapha <span class="hero__name--accent">Ben Haj Miniaoui</span>
     </h1>
-    <p class="hero__role">AI / ML Engineer</p>
+    <p class="hero__role">Machine Learning Engineer</p>
     <p class="hero__company">Scientist @ <span class="hero__name--accent">Infor</span> · Tunis, Tunisia</p>
+    <p class="hero__bio">ML engineer focused on building AI systems that work in production. Over 4 years at InstaDeep, I grew from engineer to tech lead, delivering projects across pharma, finance, sports, and recruitment. Now at Infor, building smarter product intelligence.</p>
     <div class="hero__links">
       <a href="https://github.com/mustaphabenhajm" class="btn btn--ghost" target="_blank">GitHub</a>
       <a href="https://linkedin.com/in/mustaphabenhajm" class="btn btn--ghost" target="_blank">LinkedIn</a>
       <a href="mailto:benhajm.mustapha@gmail.com" class="btn btn--primary">Contact Me</a>
     </div>
 
-    <!-- Stats inside hero -->
+    <!-- Stats -->
     <div class="hero__stats">
       <div class="stats__item">
         <span class="stats__number">4<span class="stats__unit">+</span></span>
@@ -54,7 +59,7 @@
     </div>
 
     <a class="hero__scroll-hint" href="#experience">
-      <span class="hero__scroll-hint-text">Experience</span>
+      <span class="hero__scroll-hint-text">propagate →</span>
       <div class="hero__scroll-arrow"></div>
     </a>
   </section>
@@ -62,9 +67,9 @@
   <!-- ===================== EXPERIENCE ===================== -->
   <section class="section" id="experience">
     <div class="container">
+      <p class="layer-label">hidden_layer_1</p>
       <h2 class="section__title">Experience</h2>
       <div class="timeline">
-
 
         <!-- Infor -->
         <div class="timeline__item">
@@ -72,13 +77,13 @@
             <img class="timeline__logo" src="assets/images/infor-logo.png" alt="Infor" />
             <div class="timeline__meta">
               <h3 class="timeline__role">Scientist</h3>
-              <span class="timeline__period">Present</span>
+              <span class="timeline__period">Oct 2025 – Present</span>
             </div>
           </div>
           <ul class="timeline__bullets">
-            <li>Optimized cross-sell recommendations to be <strong>customer-segment specific</strong>, improving relevance and conversion.</li>
-            <li>Optimized product similarity engine (<strong>TF-IDF</strong>, <strong>BM25</strong>, dense embeddings) by tuning default parameters and tokenization for better ranking outcomes.</li>
-            <li>Mentored an intern on product recommendation using <strong>Contextual Bandits</strong>, guiding design through delivery.</li>
+            <li>Redesigned cross-sell recommendations to be <strong>customer-segment specific</strong>, replacing generic suggestions with targeted product pairings per cohort.</li>
+            <li>Improved product similarity engine quality (<strong>TF-IDF</strong>, <strong>BM25</strong>, dense embeddings) through parameter and tokenization tuning.</li>
+            <li>Mentoring an intern on building a product recommendation system with <strong>Contextual Bandits</strong>, from design through delivery.</li>
           </ul>
         </div>
 
@@ -88,22 +93,35 @@
             <img class="timeline__logo" src="assets/images/instadeep-logo.png" alt="InstaDeep" />
             <div class="timeline__meta">
               <h3 class="timeline__role">Machine Learning Engineer</h3>
-              <span class="timeline__period">Oct 2021 – Present</span>
+              <span class="timeline__period">Oct 2021 – Oct 2025</span>
             </div>
           </div>
           <ul class="timeline__bullets">
-            <li>Led AI data extraction pipeline (Textract + YOLO + LLMs) — <strong>4 days → 10 min</strong> at 98.9% accuracy.</li>
-            <li>Built contextual bandit pricing system achieving <strong>13% NET profit increase</strong>.</li>
-            <li>Delivered BERT classifier (98.73%) + RAG system (92%) for pharma regulatory compliance.</li>
-            <li>Created internal MCP knowledge tool reducing project setup time by <strong>60%</strong>.</li>
-            <li>Built NL-to-SQL/Cypher recruitment agent serving a <strong>10K+ candidate</strong> database.</li>
-            <li>Taught NLP fundamentals at <strong>ENIT</strong> for 2 consecutive years.</li>
+            <li>Progressed from engineer to <strong>tech lead</strong>, owning projects end-to-end — code, client meetings, and sprint delivery.</li>
+            <li>Delivered production AI for clients in <strong>pharma, finance, sports, and recruitment</strong> — spanning LLM pipelines, RAG, NLP agents, RL, and CV.</li>
+            <li>Key business results: <strong>13% NET profit increase</strong> via pricing optimization; document processing cut from <strong>4 days → 10 minutes</strong> at 98.9% accuracy.</li>
+            <li>Built internal tools that saved the team time: <strong>60% faster</strong> project setup and automated literature search across <strong>400+ papers</strong>.</li>
+            <li>Mentored interns and junior engineers across multiple projects.</li>
+          </ul>
+        </div>
+
+        <!-- University Instructor -->
+        <div class="timeline__item">
+          <div class="timeline__header">
+            <div class="timeline__meta">
+              <h3 class="timeline__role">University Instructor — NLP</h3>
+              <span class="timeline__period">Dec 2023 · Dec 2024</span>
+            </div>
+          </div>
+          <p style="font-size:0.82rem;color:var(--text-muted);">National Engineering School of Tunis (ENIT)</p>
+          <ul class="timeline__bullets" style="margin-top:0.6rem;">
+            <li>Delivered a 1-month NLP fundamentals course to engineering students annually for <strong>2 consecutive years</strong>, covering core concepts and hands-on projects.</li>
           </ul>
         </div>
 
       </div>
       <a class="scroll-next" href="#projects">
-        <span class="scroll-next__text">Featured Projects</span>
+        <span class="scroll-next__text">next_layer →</span>
         <div class="scroll-next__arrow"></div>
       </a>
     </div>
@@ -112,13 +130,14 @@
   <!-- ===================== PROJECTS ===================== -->
   <section class="section section--alt" id="projects">
     <div class="container">
+      <p class="layer-label">hidden_layer_2</p>
       <h2 class="section__title">Featured Projects</h2>
       <div class="projects__grid">
 
         <div class="card">
           <div class="card__tag">LLM · OCR · AWS</div>
           <h3 class="card__title">AI Data Extraction System</h3>
-          <p class="card__desc">Led a 3-person team to build an AI pipeline using Textract, YOLO, and LLMs to extract structured data from scanned PDFs. Deployed on AWS with Streamlit + FastAPI.</p>
+          <p class="card__desc">Led a 3-person team to build an AI pipeline using Textract, YOLO, and LLMs to extract structured data from scanned PDFs. Deployed on AWS with Streamlit + FastAPI, data centralized in Athena.</p>
           <ul class="card__metrics">
             <li>4 days → <strong>10 minutes</strong> extraction time</li>
             <li><strong>98.9%</strong> accuracy</li>
@@ -126,9 +145,9 @@
         </div>
 
         <div class="card">
-          <div class="card__tag">RAG · Pricing · RL</div>
+          <div class="card__tag">Contextual Bandits · Ray · DASK</div>
           <h3 class="card__title">Contextual Bandit Pricing System</h3>
-          <p class="card__desc">Production-ready data pipeline with Ray + Athena. Parallelized inference with DASK for a contextual bandit approach to pricing optimization.</p>
+          <p class="card__desc">Production-ready data pipeline with Ray + Athena. Parallelized DASK inference with data validation for drift control. Contextual bandit approach for pricing optimization.</p>
           <ul class="card__metrics">
             <li><strong>13%</strong> NET profit increase</li>
             <li>Inference: 15 min → <strong>2 minutes</strong></li>
@@ -138,7 +157,7 @@
         <div class="card">
           <div class="card__tag">BERT · RAG · Pharma</div>
           <h3 class="card__title">AI Regulatory Response Assistant</h3>
-          <p class="card__desc">AI assistant helping pharmaceutical companies respond to health authority inquiries. BERT-based question extractor + RAG-powered answer system deployed on AWS.</p>
+          <p class="card__desc">AI assistant helping pharmaceutical companies respond to health authority inquiries. BERT-based classifier to extract questions from documents + RAG-powered answer system. Streamlit UI deployed on AWS.</p>
           <ul class="card__metrics">
             <li>BERT classifier: <strong>98.73%</strong> accuracy</li>
             <li>RAG: <strong>92%</strong> human-validated accuracy</li>
@@ -157,7 +176,7 @@
         <div class="card">
           <div class="card__tag">NLP · LlamaIndex · Neo4j</div>
           <h3 class="card__title">AI DB Manager — Recruitment Agent</h3>
-          <p class="card__desc">Natural language agent using ReAct paradigm, LlamaIndex, and GPT to query Iceberg (SQL) and Neo4j (Cypher) databases. Enables plain-English recruiter queries.</p>
+          <p class="card__desc">Natural language agent using ReAct paradigm, LlamaIndex, and OpenAI GPT to query Iceberg (SQL) and Neo4j (Cypher) databases. Streamlit UI enabling recruiters to query candidate and job info via plain English.</p>
           <ul class="card__metrics">
             <li>Supports <strong>10K+</strong> candidate database</li>
           </ul>
@@ -204,16 +223,16 @@
         <div class="card">
           <div class="card__tag">PyTorch · XGBoost · Benchmarking</div>
           <h3 class="card__title">Deep Learning for Tabular Data</h3>
-          <p class="card__desc">Researched and implemented 5+ deep models from scratch (TabNet, FT-Transformer, NODE). Built a modular benchmarking pipeline across 15+ datasets comparing DL vs. tree-based methods.</p>
+          <p class="card__desc">Researched and implemented 5+ deep models from scratch (TabNet, FT-Transformer, NODE). Built a modular benchmarking pipeline across 15+ datasets — classical tree-based models outperform DL methods by up to 20%.</p>
           <ul class="card__metrics">
             <li><strong>5+</strong> models implemented from scratch</li>
-            <li>Benchmarked on <strong>15+</strong> datasets</li>
+            <li>Tree-based outperforms DL by up to <strong>20%</strong> on tabular data</li>
           </ul>
         </div>
 
       </div>
       <a class="scroll-next" href="#skills">
-        <span class="scroll-next__text">Technical Skills</span>
+        <span class="scroll-next__text">next_layer →</span>
         <div class="scroll-next__arrow"></div>
       </a>
     </div>
@@ -222,6 +241,7 @@
   <!-- ===================== SKILLS ===================== -->
   <section class="section" id="skills">
     <div class="container">
+      <p class="layer-label">weights &amp; activations</p>
       <h2 class="section__title">Technical Skills</h2>
       <div class="skills__grid">
 
@@ -237,8 +257,8 @@
         <div class="skill-group">
           <h4 class="skill-group__title">ML / DL Frameworks</h4>
           <div class="skill-group__tags">
-            <span class="tag">PyTorch</span><span class="tag">TensorFlow</span>
-            <span class="tag">HuggingFace</span><span class="tag">Scikit-Learn</span>
+            <span class="tag">PyTorch</span><span class="tag">TensorFlow/Keras</span>
+            <span class="tag">HuggingFace Transformers</span><span class="tag">Scikit-Learn</span>
             <span class="tag">XGBoost</span><span class="tag">LightGBM</span>
             <span class="tag">PEFT</span><span class="tag">TRL</span>
           </div>
@@ -248,8 +268,8 @@
           <h4 class="skill-group__title">Cloud & Databases</h4>
           <div class="skill-group__tags">
             <span class="tag">AWS</span><span class="tag">GCP</span>
-            <span class="tag">Athena</span><span class="tag">Weaviate</span>
-            <span class="tag">Neo4j</span><span class="tag">SQL Server</span>
+            <span class="tag">Athena</span><span class="tag">Presto</span>
+            <span class="tag">Weaviate</span><span class="tag">Neo4j</span><span class="tag">SQL Server</span>
           </div>
         </div>
 
@@ -265,7 +285,7 @@
 
       </div>
       <a class="scroll-next" href="#education">
-        <span class="scroll-next__text">Education & Certifications</span>
+        <span class="scroll-next__text">next_layer →</span>
         <div class="scroll-next__arrow"></div>
       </a>
     </div>
@@ -274,6 +294,7 @@
   <!-- ===================== EDUCATION & CERTS ===================== -->
   <section class="section section--alt" id="education">
     <div class="container">
+      <p class="layer-label">output_layer</p>
       <h2 class="section__title">Education & Certifications</h2>
       <div class="edu__grid">
         <div class="edu__item">
@@ -291,11 +312,6 @@
           <h4 class="edu__degree">Reinforcement Learning Nanodegree</h4>
           <p class="edu__school">Udacity</p>
         </div>
-        <div class="edu__item">
-          <span class="edu__year">2023 – 2024</span>
-          <h4 class="edu__degree">University Instructor — NLP</h4>
-          <p class="edu__school">National Engineering School of Tunis (ENIT)</p>
-        </div>
       </div>
     </div>
   </section>
@@ -311,6 +327,7 @@
   </footer>
 
   <script>
+    /* ---- Back to top ---- */
     const btn = document.getElementById('backToTop');
     window.addEventListener('scroll', () => {
       btn.classList.toggle('back-to-top--visible', window.scrollY > 400);
@@ -318,6 +335,142 @@
     btn.addEventListener('click', () => {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
+
+    /* ---- Neural Network Canvas ---- */
+    (function () {
+      const canvas = document.getElementById('nn-canvas');
+      const ctx = canvas.getContext('2d');
+
+      const NODE_COLOR  = '#00d4ff';
+      const EDGE_COLOR  = 'rgba(0, 212, 255, 0.12)';
+      const NODE_COLOR2 = '#7c3aed';
+      const PULSE_COLOR = 'rgba(0, 212, 255, 0.6)';
+
+      let W, H, nodes, edges;
+      const NODE_COUNT = 60;
+      const MAX_DIST   = 180;
+
+      function resize() {
+        W = canvas.width  = window.innerWidth;
+        H = canvas.height = window.innerHeight;
+        init();
+      }
+
+      function rand(min, max) { return Math.random() * (max - min) + min; }
+
+      function init() {
+        nodes = Array.from({ length: NODE_COUNT }, () => ({
+          x:   rand(0, W),
+          y:   rand(0, H),
+          vx:  rand(-0.3, 0.3),
+          vy:  rand(-0.3, 0.3),
+          r:   rand(1.5, 3.5),
+          pulse: Math.random() * Math.PI * 2,
+          pulseSpeed: rand(0.02, 0.06),
+          type: Math.random() < 0.25 ? 'hidden' : 'input', // visual variety
+        }));
+        buildEdges();
+      }
+
+      function buildEdges() {
+        edges = [];
+        for (let i = 0; i < nodes.length; i++) {
+          for (let j = i + 1; j < nodes.length; j++) {
+            const dx = nodes[i].x - nodes[j].x;
+            const dy = nodes[i].y - nodes[j].y;
+            if (Math.sqrt(dx * dx + dy * dy) < MAX_DIST) {
+              edges.push([i, j]);
+            }
+          }
+        }
+      }
+
+      // Signal pulses traveling along edges
+      const signals = [];
+      function spawnSignal() {
+        if (edges.length === 0) return;
+        const edge = edges[Math.floor(Math.random() * edges.length)];
+        signals.push({ edge, t: 0, speed: rand(0.004, 0.012) });
+      }
+      setInterval(spawnSignal, 300);
+
+      function draw(time) {
+        ctx.clearRect(0, 0, W, H);
+
+        // Move nodes
+        nodes.forEach(n => {
+          n.x += n.vx;
+          n.y += n.vy;
+          if (n.x < 0 || n.x > W) n.vx *= -1;
+          if (n.y < 0 || n.y > H) n.vy *= -1;
+          n.pulse += n.pulseSpeed;
+        });
+
+        // Rebuild edges periodically is expensive; instead draw dynamically
+        ctx.lineWidth = 0.5;
+        for (let i = 0; i < nodes.length; i++) {
+          for (let j = i + 1; j < nodes.length; j++) {
+            const a = nodes[i], b = nodes[j];
+            const dx = a.x - b.x, dy = a.y - b.y;
+            const dist = Math.sqrt(dx * dx + dy * dy);
+            if (dist < MAX_DIST) {
+              const alpha = (1 - dist / MAX_DIST) * 0.25;
+              ctx.strokeStyle = `rgba(0, 212, 255, ${alpha})`;
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(b.x, b.y);
+              ctx.stroke();
+            }
+          }
+        }
+
+        // Draw signals
+        for (let s = signals.length - 1; s >= 0; s--) {
+          const sig = signals[s];
+          sig.t += sig.speed;
+          if (sig.t > 1) { signals.splice(s, 1); continue; }
+          const [i, j] = sig.edge;
+          if (!nodes[i] || !nodes[j]) { signals.splice(s, 1); continue; }
+          const x = nodes[i].x + (nodes[j].x - nodes[i].x) * sig.t;
+          const y = nodes[i].y + (nodes[j].y - nodes[i].y) * sig.t;
+          const grd = ctx.createRadialGradient(x, y, 0, x, y, 6);
+          grd.addColorStop(0, PULSE_COLOR);
+          grd.addColorStop(1, 'transparent');
+          ctx.fillStyle = grd;
+          ctx.beginPath();
+          ctx.arc(x, y, 6, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // Draw nodes
+        nodes.forEach(n => {
+          const glow = 0.5 + 0.5 * Math.sin(n.pulse);
+          const r = n.r + glow * 1.5;
+          const color = n.type === 'hidden' ? NODE_COLOR2 : NODE_COLOR;
+
+          // Glow halo
+          const grd = ctx.createRadialGradient(n.x, n.y, 0, n.x, n.y, r * 4);
+          grd.addColorStop(0, n.type === 'hidden' ? 'rgba(124,58,237,0.3)' : 'rgba(0,212,255,0.3)');
+          grd.addColorStop(1, 'transparent');
+          ctx.fillStyle = grd;
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, r * 4, 0, Math.PI * 2);
+          ctx.fill();
+
+          // Core
+          ctx.fillStyle = color;
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, r, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        requestAnimationFrame(draw);
+      }
+
+      window.addEventListener('resize', resize);
+      resize();
+      requestAnimationFrame(draw);
+    })();
   </script>
 </body>
 </html>
